@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "title": "小说标题",
+    "genre": "仙侠/科幻/都市/言情/悬疑",
+    "target_total_words": 300000,
+    "chapter_count": 100,
+    "words_per_chapter": "2500-3500"
+  },
+  "outline_confirmed": false,
+  "current_chapter": 1,
+  "characters": [],
+  "timeline": [],
+  "unresolved_threads": [],
+  "last_accessed": "",
+  "total_words_written": 0
+}
